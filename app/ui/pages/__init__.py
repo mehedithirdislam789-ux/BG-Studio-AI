@@ -1,0 +1,1 @@
+"""Application workspace and navigation pages."""

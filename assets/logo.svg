@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="256" height="256"
+     viewBox="0 0 256 256">
+
+    <defs>
+        <linearGradient id="aurora"
+                        x1="0%" y1="0%"
+                        x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#C4B5FD"/>
+            <stop offset="100%" stop-color="#7DD3FC"/>
+        </linearGradient>
+    </defs>
+
+    <rect x="8" y="8" width="240" height="240"
+          rx="56" fill="#141827"
+          stroke="#30384D" stroke-width="4"/>
+
+    <rect x="48" y="65" width="142" height="143"
+          rx="25" fill="#1C2235"
+          stroke="url(#aurora)" stroke-width="7"/>
+
+    <circle cx="85" cy="102" r="15"
+            fill="#A78BFA"/>
+
+    <path d="M50 180 L91 141 L121 166 L151 127 L188 175"
+          fill="none" stroke="url(#aurora)"
+          stroke-width="7"
+          stroke-linecap="round"
+          stroke-linejoin="round"/>
+
+    <path d="M190 20 Q196 61 237 68 Q196 75 190 116 Q184 75 143 68 Q184 61 190 20Z"
+          fill="url(#aurora)"
+          stroke="#141827" stroke-width="4"/>
+
+    <path d="M225 115 Q228 132 245 135 Q228 138 225 155 Q222 138 205 135 Q222 132 225 115Z"
+          fill="#7DD3FC"/>
+
+</svg>
